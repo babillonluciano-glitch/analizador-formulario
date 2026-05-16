@@ -1,0 +1,7 @@
+formulario Persona {
+
+    nombre : texto = "Juan";
+    edad : numero = 20;
+    activo : booleano = verdadero;
+
+}

@@ -1,0 +1,14 @@
+{
+  "name": "analizador",
+  "version": "1.0.0",
+  "type": "module",
+
+  "scripts": {
+    "build": "java -jar antlr-4.13.1-complete.jar -Dlanguage=JavaScript -visitor Formulario.g4",
+    "start": "node index.js"
+  },
+
+  "dependencies": {
+    "antlr4": "^4.13.1"
+  }
+}
